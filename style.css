@@ -1,0 +1,8 @@
+body{margin:0;background:#141c33;color:#efe6d4;font:16px/1.7 -apple-system,Roboto,"Segoe UI",sans-serif}
+main{max-width:680px;margin:0 auto;padding:40px 22px 60px}
+h1{font-size:28px;margin:0 0 6px}h2{font-size:19px;margin:32px 0 6px;color:#ffe08a}
+.sub{color:#b9aecb;margin:0 0 24px}a{color:#ffb85c}
+.card{background:#1d2846;border-radius:16px;padding:18px 20px;margin:14px 0;border:1px solid rgba(255,255,255,.08)}
+nav{font-size:14px;margin-bottom:28px}nav a{margin-right:14px}
+img.icon{width:84px;height:84px;border-radius:20px;display:block;margin-bottom:16px;}
+footer{margin-top:40px;color:#8a809c;font-size:13px}
